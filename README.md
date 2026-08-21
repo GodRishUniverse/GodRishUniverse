@@ -2,12 +2,12 @@
 
 
 <h2 style="text-align: center;"> Currently At: </h2>
-ROCm team at [AMD](https://www.amd.com/en.html) as a ML intern/Co-Op/PEY (Summer 2026) and working on inference on RDNA and making GPUs go brrrrr.
+ROCm team at AMD as a ML intern/Co-Op/PEY (Summer 2026) and working on inference on RDNA and making GPUs go brrrrr.
 
 
 <h2 style="text-align: center;"> About ME </h2>
 
-*  I like to innovate and make things I find interesting!
+* I like to innovate and make things I find interesting!
 * A passionate AI/DL/ML researcher/developer/aficionado and HPC and distributed computing enthusiast with interests in system design and large projects. 
 * I’m currently working on a Neural Networks Engine in C++ and CUDA.
 
