@@ -2,7 +2,7 @@
 
 
 <h2 style="text-align: center;"> Currently At: </h2>
-ROCm team at AMD as a ML intern/Co-Op/PEY (Summer 2026) and working on inference on RDNA and making GPUs go brrrrr.
+ROCm team at AMD as a ML intern/Co-Op/PEY (Summer 2026) and working on inference and kernel optimization on RDNA and making GPUs go brrrrr.
 
 
 <h2 style="text-align: center;"> About ME </h2>
