@@ -24,9 +24,9 @@ ROCm team at AMD as a ML intern/Co-Op/PEY (Summer 2026) and working on inference
 
 <h2 style="text-align: center;"> Tech Stack </h2>
 <p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
+  <a href="https://skillicons.dev/">
     <img
-      src="https://go-skill-icons.vercel.app/api/icons?i=py,pytorch,cpp,cuda,rust,tensorflow,sklearn,c,java,dart,flutter,firebase,r,matlab,mysql,sqlite,latex,html,css,git,gitlab,docker,linux"
+      src="https://skillicons.dev/icons?i=py,pytorch,cpp,cuda,rust,tensorflow,sklearn,c,java,dart,flutter,firebase,r,matlab,mysql,sqlite,latex,html,css,git,gitlab,docker,linux"
     />
   </a>
 </p>
